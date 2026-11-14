@@ -1,0 +1,148 @@
+{
+  "misterios": {
+    "gozosos": {
+      "nome_latim": "Mysteria Gaudiosa",
+      "nome_portugues": "Mistérios Gozosos",
+      "itens": [
+        {
+          "numero": 1,
+          "portugues": "Anunciação do Anjo à Virgem Maria",
+          "latim": "Annuntiatio Angeli ad Virginem Mariam",
+          "referencia": "Lucas 1, 26-38"
+        },
+        {
+          "numero": 2,
+          "portugues": "Visitação de Maria a Santa Isabel",
+          "latim": "Visitatio Mariae ad Sanctam Elisabeth",
+          "referencia": "Lucas 1, 39-56"
+        },
+        {
+          "numero": 3,
+          "portugues": "Nascimento de Jesus em Belém",
+          "latim": "Nativitas Iesu in Bethlehem",
+          "referencia": "Lucas 2, 6-20"
+        },
+        {
+          "numero": 4,
+          "portugues": "Apresentação de Jesus no Templo",
+          "latim": "Praesentatio Iesu in Templo",
+          "referencia": "Lucas 2, 22-39"
+        },
+        {
+          "numero": 5,
+          "portugues": "Perda e encontro de Jesus no Templo",
+          "latim": "Amissio et Inventio Iesu in Templo",
+          "referencia": "Lucas 2, 41-51"
+        }
+      ]
+    },
+    "luminosos": {
+      "nome_latim": "Mysteria Luminosa",
+      "nome_portugues": "Mistérios Luminosos",
+      "itens": [
+        {
+          "numero": 1,
+          "portugues": "Batismo de Jesus",
+          "latim": "Baptismus Iesu",
+          "referencia": "Mateus 3, 13-17; Marcos 1, 9-11; Lucas 3, 21-22"
+        },
+        {
+          "numero": 2,
+          "portugues": "Autorrevelação de Jesus nas bodas de Caná",
+          "latim": "Auto-revelatio Iesu in nuptiis Canae",
+          "referencia": "João 2, 1-12"
+        },
+        {
+          "numero": 3,
+          "portugues": "Anúncio do Reino de Deus e convite à conversão",
+          "latim": "Annuntiatio Regni Dei et invitatio ad conversionem",
+          "referencia": "Mateus 4, 17; Marcos 1, 14-15"
+        },
+        {
+          "numero": 4,
+          "portugues": "Transfiguração de Jesus no Tabor",
+          "latim": "Transfiguratio Iesu in Monte Thabor",
+          "referencia": "Mateus 17, 1-8; Marcos 9, 2-8; Lucas 9, 28-36"
+        },
+        {
+          "numero": 5,
+          "portugues": "Instituição da Eucaristia",
+          "latim": "Institutio Eucharistiae",
+          "referencia": "Mateus 26, 26-30; Marcos 14, 22-26; Lucas 22, 14-20; João 13, 1-20"
+        }
+      ]
+    },
+    "dolorosos": {
+      "nome_latim": "Mysteria Dolorosa",
+      "nome_portugues": "Mistérios Dolorosos",
+      "itens": [
+        {
+          "numero": 1,
+          "portugues": "Agonia de Jesus no Horto das Oliveiras",
+          "latim": "Agonia Iesu in Horto Olivarum",
+          "referencia": "Mateus 26, 36-46; Marcos 14, 32-42; Lucas 22, 39-46"
+        },
+        {
+          "numero": 2,
+          "portugues": "Flagelação de Jesus preso à coluna",
+          "latim": "Flagellatio Iesu ad columnam ligati",
+          "referencia": "Mateus 27, 26; Marcos 15, 15; João 19, 1"
+        },
+        {
+          "numero": 3,
+          "portugues": "Coroação de espinhos",
+          "latim": "Coronatio spinis",
+          "referencia": "Mateus 27, 29-30; Marcos 15, 16-20"
+        },
+        {
+          "numero": 4,
+          "portugues": "Jesus carregando a Cruz a caminho do Calvário",
+          "latim": "Iesus crucem baiulans ad Calvariam",
+          "referencia": "Mateus 27, 31-32; Marcos 15, 20b-21; Lucas 23, 26-32; João 19, 16-17"
+        },
+        {
+          "numero": 5,
+          "portugues": "A crucificação e morte de Jesus na Cruz",
+          "latim": "Crucifixio et mors Iesu in Cruce",
+          "referencia": "Mateus 27, 33-56; Marcos 15, 22-41; Lucas 23, 33-46; João 19, 17-37"
+        }
+      ]
+    },
+    "gloriosos": {
+      "nome_latim": "Mysteria Gloriosa",
+      "nome_portugues": "Mistérios Gloriosos",
+      "itens": [
+        {
+          "numero": 1,
+          "portugues": "Ressurreição de Jesus",
+          "latim": "Resurrectio Iesu",
+          "referencia": "Mateus 28, 1-10; Marcos 16, 1-8; Lucas 24, 1-12; João 20, 1-18"
+        },
+        {
+          "numero": 2,
+          "portugues": "Ascensão do Senhor",
+          "latim": "Ascensio Domini",
+          "referencia": "Marcos 16, 19-20; Lucas 24, 50-53; Atos 1, 6-11"
+        },
+        {
+          "numero": 3,
+          "portugues": "Vinda do Espírito Santo",
+          "latim": "Adventus Spiritus Sancti",
+          "referencia": "Atos 2, 1-13"
+        },
+        {
+          "numero": 4,
+          "portugues": "Assunção de Maria",
+          "latim": "Assumptio Mariae",
+          "referencia": "Apocalipse 12, 1"
+        },
+        {
+          "numero": 5,
+          "portugues": "Coroação de Maria como Rainha dos anjos e dos santos",
+          "latim": "Coronatio Mariae ut Reginae Angelorum et Sanctorum",
+          "referencia": "Apocalipse 12, 1-6"
+        }
+      ]
+    }
+  }
+}

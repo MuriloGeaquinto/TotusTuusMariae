@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#1e3a5f" />
+  <title>Totus Tuus Mariae</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="img/logo.png">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <img src="img/logo.png" alt="Logo Totus Tuus Mariae" class="logo" onerror="this.style.display='none'" />
+      <h1 class="app-title">Totus Tuus Mariae</h1>
+    </div>
+
+    <!-- Controles de acessibilidade (visíveis nas telas de oração) -->
+    <div class="header-controls" id="headerControls" hidden>
+      <div class="lang-switch" role="group" aria-label="Seletor de idioma">
+        <button type="button" class="lang-btn active" data-lang="portugues" aria-pressed="true">PT</button>
+        <button type="button" class="lang-btn" data-lang="latim" aria-pressed="false">LA</button>
+      </div>
+      <div class="font-controls" role="group" aria-label="Ajuste de fonte">
+        <button type="button" id="fontMinus" class="font-btn" aria-label="Diminuir fonte">A-</button>
+        <button type="button" id="fontPlus" class="font-btn" aria-label="Aumentar fonte">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- TELA INICIAL -->
+    <section id="screen-home" class="screen active">
+      <p class="intro">
+        Prepare-se para a Consagração a Nossa Senhora segundo o método de
+        São Luís Maria Grignion de Montfort.
+      </p>
+
+      <h2 class="section-title">Escolha um título mariano</h2>
+      <ul id="titulosList" class="titulos-list" aria-live="polite">
+        <li class="loading">Carregando...</li>
+      </ul>
+
+      <div class="divider"><span>ou</span></div>
+
+      <h2 class="section-title">Data personalizada</h2>
+      <div class="custom-date">
+        <label for="customDate">Data da consagração (festa):</label>
+        <input type="date" id="customDate" />
+        <button type="button" id="customDateBtn" class="btn-primary">Usar esta data</button>
+      </div>
+
+      <p id="homeError" class="error" role="alert"></p>
+    </section>
+
+    <!-- TELA DE RESULTADO / CRONOGRAMA -->
+    <section id="screen-day" class="screen">
+      <button type="button" class="btn-back" id="backBtn">&larr; Voltar</button>
+
+      <div id="dayStatus" class="day-status" aria-live="polite"></div>
+
+      <div id="dayContent" class="day-content"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Ad Maiorem Dei Gloriam · Totus Tuus Mariae</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

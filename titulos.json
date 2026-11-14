@@ -1,0 +1,8 @@
+[
+  { "titulo": "Nossa Senhora Aparecida",     "dia": "10-12", "imagem": "aparecida.jpg" },
+  { "titulo": "Nossa Senhora das Graças",    "dia": "11-27", "imagem": "gracas.jpg" },
+  { "titulo": "Nossa Senhora de Guadalupe",  "dia": "12-12", "imagem": "guadalupe.jpg" },
+  { "titulo": "Nossa Senhora de Fátima",     "dia": "05-13", "imagem": "fatima.jpg" },
+  { "titulo": "Imaculada Conceição",         "dia": "12-08", "imagem": "imaculada.jpg" },
+  { "titulo": "Nossa Senhora de Lourdes",    "dia": "02-11", "imagem": "lourdes.jpg" }
+]
