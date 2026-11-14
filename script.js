@@ -304,7 +304,16 @@ const App = (() => {
     document.getElementById('screen-home').classList.remove('active');
     document.getElementById('screen-day').classList.add('active');
     document.getElementById('headerControls').hidden = false;
+    history.pushState({ screen: 'day' }, '', '');
     renderTelaDia();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function voltarParaHome() {
+    document.getElementById('screen-day').classList.remove('active');
+    document.getElementById('screen-home').classList.add('active');
+    document.getElementById('headerControls').hidden = true;
+    document.getElementById('homeError').textContent = '';
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -445,17 +454,21 @@ const App = (() => {
 
   function configurarNavegacao() {
     document.getElementById('backBtn').addEventListener('click', () => {
-      document.getElementById('screen-day').classList.remove('active');
-      document.getElementById('screen-home').classList.add('active');
-      document.getElementById('headerControls').hidden = true;
-      document.getElementById('homeError').textContent = '';
+      history.back();
     });
     document.getElementById('customDateBtn').addEventListener('click', selecionarDataPersonalizada);
+    window.addEventListener('popstate', (e) => {
+      const telaDiaAtiva = document.getElementById('screen-day').classList.contains('active');
+      if (telaDiaAtiva && (!e.state || e.state.screen !== 'day')) {
+        voltarParaHome();
+      }
+    });
   }
 
   async function init() {
     configurarControles();
     configurarNavegacao();
+    history.replaceState({ screen: 'home' }, '', '');
     try { await carregarDados(); } catch (e) { console.error(e); }
     renderTitulos();
   }
