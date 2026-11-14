@@ -1,6 +1,6 @@
 # Totus Tuus Mariae 🕊️
 
-**Totus Tuus Mariae** é um aplicativo web *mobile-first* desenvolvido para auxiliar os fiéis no processo de **Consagração a Jesus pelas mãos de Maria Nossa Senhora**, seguindo o método espiritual de São Luís Maria Grignion de Montfort.
+**Totus Tuus Mariae** é um aplicativo web *mobile-first* desenvolvido para auxiliar os fiéis no processo de **Consagração a Jesus pelas mãos de Maria**, seguindo o método espiritual de São Luís Maria Grignion de Montfort.
 
 A plataforma oferece uma jornada guiada de **33 dias de preparação**, culminando no **34º dia**, o dia da Consagração. O aplicativo calcula automaticamente o cronograma com base na data de uma festa mariana escolhida (ou em uma data personalizada), apresentando reflexões diárias, orações (em Português e Latim) e os mistérios do Santo Terço correspondentes ao dia da semana.
 
