@@ -172,6 +172,87 @@ body {
   padding-left: 0.6rem;
 }
 
+/* ============ AVISO DE NOVO ENDEREÇO ============ */
+.update-banner {
+  background: linear-gradient(135deg, #fff9e6 0%, #faf1cf 100%);
+  border: 1px solid var(--dourado);
+  border-left: 5px solid var(--dourado);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 4px 12px rgba(201, 162, 39, 0.18);
+}
+
+.update-banner-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.update-banner-text {
+  font-size: 0.92rem;
+  color: var(--texto);
+  line-height: 1.55;
+}
+
+.update-banner-text strong {
+  color: var(--azul);
+}
+
+.update-banner-text a {
+  color: var(--azul-claro);
+  font-weight: 700;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.update-banner-text a:hover {
+  color: var(--dourado);
+}
+
+.update-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.btn-new-address,
+.btn-copy-address {
+  flex: 1 1 auto;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font-size: 0.9rem;
+  padding: 0.65rem 0.9rem;
+}
+
+.btn-copy-address {
+  background: transparent;
+  border: 1px solid var(--azul);
+  color: var(--azul);
+  border-radius: 10px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, opacity 0.2s;
+}
+
+.btn-copy-address:hover {
+  background: var(--azul);
+  color: var(--branco);
+}
+
+.btn-copy-address:disabled {
+  opacity: 0.7;
+  cursor: default;
+  background: var(--dourado);
+  color: var(--azul);
+  border-color: var(--dourado);
+}
+
 /* ============ LISTA DE TÍTULOS ============ */
 .titulos-list {
   list-style: none;
@@ -255,259 +336,4 @@ body {
   font-size: 0.85rem;
 }
 
-.divider::before,
-.divider::after {
-  content: '';
-  flex: 1;
-  height: 1px;
-  background: var(--borda);
-}
-
-/* ============ DATA PERSONALIZADA ============ */
-.custom-date {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  background: var(--branco);
-  border: 1px solid var(--borda);
-  border-radius: var(--radius);
-  padding: 0.9rem;
-}
-
-.custom-date label {
-  font-size: 0.88rem;
-  color: var(--texto-suave);
-  font-weight: 700;
-}
-
-.custom-date input[type="date"] {
-  font-family: inherit;
-  font-size: 0.95rem;
-  padding: 0.6rem;
-  border: 1px solid var(--borda);
-  border-radius: 10px;
-  color: var(--texto);
-  background: var(--creme);
-  width: 100%;
-}
-
-.btn-primary {
-  background: linear-gradient(135deg, var(--azul) 0%, var(--azul-claro) 100%);
-  color: var(--branco);
-  border: none;
-  padding: 0.75rem 1rem;
-  border-radius: 10px;
-  font-family: inherit;
-  font-size: 0.95rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: opacity 0.2s, transform 0.15s;
-}
-
-.btn-primary:active {
-  transform: scale(0.98);
-}
-
-.btn-primary:hover {
-  opacity: 0.92;
-}
-
-.btn-back {
-  background: transparent;
-  border: 1px solid var(--azul);
-  color: var(--azul);
-  font-family: inherit;
-  font-size: 0.85rem;
-  font-weight: 700;
-  padding: 0.45rem 0.85rem;
-  border-radius: 999px;
-  cursor: pointer;
-  margin-bottom: 0.9rem;
-}
-
-.btn-back:active {
-  background: var(--azul);
-  color: var(--branco);
-}
-
-.error {
-  color: var(--erro);
-  font-size: 0.85rem;
-  margin-top: 0.6rem;
-  min-height: 1.2em;
-  text-align: center;
-}
-
-/* ============ TELA DO DIA ============ */
-.day-status {
-  background: var(--branco);
-  border: 1px solid var(--borda);
-  border-left: 5px solid var(--dourado);
-  border-radius: var(--radius);
-  padding: 0.9rem 1rem;
-  margin-bottom: 1rem;
-  box-shadow: var(--sombra);
-}
-
-.day-status h2 {
-  font-size: 1.05rem;
-  color: var(--azul);
-  margin-bottom: 0.3rem;
-}
-
-.day-status p {
-  font-size: 0.9rem;
-  color: var(--texto-suave);
-}
-
-.day-status .highlight {
-  color: var(--azul);
-  font-weight: 700;
-}
-
-/* Cards de conteúdo */
-.card {
-  background: var(--branco);
-  border: 1px solid var(--borda);
-  border-radius: var(--radius);
-  padding: 1rem;
-  margin-bottom: 1rem;
-  box-shadow: 0 2px 8px rgba(30, 58, 95, 0.06);
-}
-
-.card h3 {
-  font-size: 0.95rem;
-  color: var(--azul);
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
-  margin-bottom: 0.6rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid var(--borda);
-}
-
-.card .etapa-label {
-  display: inline-block;
-  background: var(--dourado-suave);
-  color: var(--azul);
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  margin-bottom: 0.5rem;
-}
-
-.reflexao-texto {
-  font-size: 0.97rem;
-  color: var(--texto);
-  line-height: 1.7;
-}
-
-.oracao-bloco {
-  margin-bottom: 0.9rem;
-}
-
-.oracao-bloco:last-child {
-  margin-bottom: 0;
-}
-
-.oracao-nome {
-  font-weight: 700;
-  color: var(--azul);
-  font-size: 0.92rem;
-  margin-bottom: 0.25rem;
-}
-
-.oracao-texto {
-  font-size: 0.92rem;
-  color: var(--texto);
-  white-space: pre-line;
-  line-height: 1.65;
-}
-
-/* Mistérios */
-.misterio-grupo {
-  margin-top: 0.5rem;
-}
-
-.misterio-grupo h4 {
-  font-size: 0.9rem;
-  color: var(--azul-claro);
-  font-style: italic;
-  margin-bottom: 0.5rem;
-}
-
-.misterio-item {
-  display: flex;
-  gap: 0.6rem;
-  padding: 0.5rem 0;
-  border-bottom: 1px dashed var(--borda);
-}
-
-.misterio-item:last-child {
-  border-bottom: none;
-}
-
-.misterio-num {
-  flex-shrink: 0;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--azul);
-  color: var(--branco);
-  font-size: 0.78rem;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.misterio-titulo {
-  font-weight: 700;
-  font-size: 0.9rem;
-  color: var(--texto);
-}
-
-.misterio-ref {
-  font-size: 0.78rem;
-  color: var(--texto-suave);
-  font-style: italic;
-}
-
-/* ============ FOOTER ============ */
-.app-footer {
-  text-align: center;
-  padding: 1rem;
-  color: var(--texto-suave);
-  font-size: 0.75rem;
-  font-style: italic;
-}
-
-/* ============ RESPONSIVO ============ */
-@media (min-width: 480px) {
-  .app-title { font-size: 1.4rem; }
-  .titulo-nome { font-size: 1.02rem; }
-}
-
-@media (min-width: 768px) {
-  #app { padding: 1.5rem; }
-  .app-header { padding: 1rem 1.5rem; }
-}
-
-/* ============ DIA DA CONSAGRAÇÃO ============ */
-.consagracao-card {
-  background: linear-gradient(135deg, #fff9e6 0%, #faf1cf 100%);
-  border: 2px solid var(--dourado);
-  box-shadow: 0 6px 18px rgba(201, 162, 39, 0.28);
-}
-
-.consagracao-card .etapa-label {
-  background: var(--dourado);
-  color: #fff;
-}
-
-.consagracao-card h3 {
-  color: var(--azul);
-  border-bottom-color: var(--dourado);
-}
+.divider
