@@ -465,9 +465,54 @@ const App = (() => {
     });
   }
 
+  /* ---------- Aviso de novo endereço ---------- */
+  function configurarBannerEndereco() {
+    const newAddress = 'https://totustuusmariae.vercel.app';
+    const copyBtn = document.getElementById('copyAddressBtn');
+
+    if (!copyBtn) return;
+
+    function feedbackCopiado() {
+      const originalText = copyBtn.textContent;
+      copyBtn.textContent = 'Endereço copiado!';
+      copyBtn.disabled = true;
+      setTimeout(() => {
+        copyBtn.textContent = originalText;
+        copyBtn.disabled = false;
+      }, 2000);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedbackCopiado();
+      } catch (err) {
+        alert('Não foi possível copiar. O endereço é: ' + newAddress);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    copyBtn.addEventListener('click', () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(newAddress)
+          .then(feedbackCopiado)
+          .catch(() => fallbackCopy(newAddress));
+      } else {
+        fallbackCopy(newAddress);
+      }
+    });
+  }
+
   async function init() {
     configurarControles();
     configurarNavegacao();
+    configurarBannerEndereco();
     history.replaceState({ screen: 'home' }, '', '');
     try { await carregarDados(); } catch (e) { console.error(e); }
     renderTitulos();
