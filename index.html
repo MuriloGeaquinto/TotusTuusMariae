@@ -31,6 +31,24 @@
   <main id="app">
     <!-- TELA INICIAL -->
     <section id="screen-home" class="screen active">
+      <!-- AVISO DE NOVO ENDEREÇO -->
+      <div class="update-banner" id="updateBanner" role="region" aria-label="Aviso de atualização da plataforma">
+        <div class="update-banner-content">
+          <p class="update-banner-text">
+            <strong>Plataforma atualizada!</strong> Acesse o novo endereço:
+            <a href="https://totustuusmariae.vercel.app" target="_blank" rel="noopener noreferrer">totustuusmariae.vercel.app</a>
+          </p>
+          <div class="update-banner-actions">
+            <a href="https://totustuusmariae.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary btn-new-address" id="goToNewAddressBtn">
+              Ir para o novo endereço
+            </a>
+            <button type="button" class="btn-secondary btn-copy-address" id="copyAddressBtn">
+              Copiar novo endereço
+            </button>
+          </div>
+        </div>
+      </div>
+
       <p class="intro">
         Prepare-se para a Consagração a Nossa Senhora segundo o método de
         São Luís Maria Grignion de Montfort.
@@ -68,5 +86,57 @@
   </footer>
 
   <script src="script.js"></script>
+  <script>
+    // Lógica do aviso de novo endereço
+    (function() {
+      const newAddress = 'https://totustuusmariae.vercel.app';
+      const copyBtn = document.getElementById('copyAddressBtn');
+      const goBtn = document.getElementById('goToNewAddressBtn');
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function() {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(newAddress).then(function() {
+              // Feedback visual temporário
+              const originalText = copyBtn.textContent;
+              copyBtn.textContent = 'Endereço copiado!';
+              copyBtn.disabled = true;
+              setTimeout(function() {
+                copyBtn.textContent = originalText;
+                copyBtn.disabled = false;
+              }, 2000);
+            }).catch(function() {
+              // Fallback para navegadores sem clipboard API
+              fallbackCopy(newAddress);
+            });
+          } else {
+            fallbackCopy(newAddress);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          const originalText = copyBtn.textContent;
+          copyBtn.textContent = 'Endereço copiado!';
+          copyBtn.disabled = true;
+          setTimeout(function() {
+            copyBtn.textContent = originalText;
+            copyBtn.disabled = false;
+          }, 2000);
+        } catch (err) {
+          alert('Não foi possível copiar. O endereço é: ' + newAddress);
+        }
+        document.body.removeChild(textarea);
+      }
+    })();
+  </script>
 </body>
 </html>
